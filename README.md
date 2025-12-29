@@ -1,6 +1,6 @@
 # Student Data Program (Java)
 
-A simple Java console application designed to allow users to input and display student data using Object-Oriented Programming (OOP) principles. This project is structured specifically for beginners to practice fundamental Java concepts.
+A simple Java console application that demonstrates how to create and display student data using Object-Oriented Programming (OOP) principles. This project is structured specifically for beginners to practice fundamental Java concepts.
 
 ---
 
@@ -60,7 +60,7 @@ The main program workflow includes:
 
 1. **Clone or download this repository**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Java-Data-Kampus-OOP.git
+   git clone <repository-url>
    cd Java-Data-Kampus-OOP
    ```
 
