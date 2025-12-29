@@ -7,15 +7,15 @@ A simple Java console application designed to allow users to input and display s
 ## 📚 Learning Objectives
 
 - ✅ Understand basic OOP concepts (Classes, Objects, and Constructors)
-- ✅ Practice the implementation of Arrays of Objects
-- ✅ Learn to handle user input using the `Scanner` class
+- ✅ Practice creating and using multiple objects
+- ✅ Learn to organize data using classes with attributes
 - ✅ Display formatted data using class methods
 
 ---
 
 ## ✨ Key Features
 
-- **Multi-Input**: Capability to enter data for multiple students in one session
+- **Multiple Objects**: Creates and manages multiple student objects
 - **Object Storage**: Stores student information efficiently within objects
 - **Structured Output**: Displays all stored data in a clean, readable format
 - **Clean Code**: Written with simplicity to facilitate the learning process
@@ -45,9 +45,9 @@ A specific method used to print student details to the terminal.
 ### 4. Main Method
 The main program workflow includes:
 
-1. Creating student objects
-2. Storing student objects into an Array
-3. Displaying all data retrieved from the array
+1. Creating multiple student objects with hardcoded data
+2. Calling the `tampildata()` method on each object
+3. Displaying all student data in a formatted manner
 
 ---
 
@@ -60,7 +60,7 @@ The main program workflow includes:
 
 1. **Clone or download this repository**
    ```bash
-   git clone https://github.com/EkaMiharja/Java-Data-Kampus-OOP.git
+   git clone https://github.com/YOUR-USERNAME/Java-Data-Kampus-OOP.git
    cd Java-Data-Kampus-OOP
    ```
 
@@ -76,11 +76,13 @@ The main program workflow includes:
    java datasekolah
    ```
 
-5. **Follow the instructions** displayed in the terminal
+5. **View the output** displayed in the terminal
 
 ---
 
 ## 📝 Example Output
+
+When you run the program, you'll see output for multiple students:
 
 ```
 ==============================================
@@ -89,15 +91,23 @@ NIM           : 3201234567890001
 Prodi         : Teknik Multimedia dan Jaringan
 Jurusan       : Teknik Informatika
 ==============================================
+==============================================
+Nama          : Fathir Diaz
+NIM           : 3201234567890001
+Prodi         : Teknik Multimedia dan Jaringan
+Jurusan       : Teknik Informatika
+==============================================
+... (and more students)
 ```
 
 ---
 
 ## 📌 Notes
 
-- This program does not currently include input validation (e.g., data type checking)
+- The program currently uses hardcoded student data (defined in the code)
 - Data is stored in memory (RAM), meaning it will be lost once the program is closed
-- Developed strictly for educational purposes
+- Developed strictly for educational purposes to demonstrate OOP concepts
+- Future enhancements could include user input using the `Scanner` class
 
 ---
 
